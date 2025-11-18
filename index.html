@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="SaimStudio" />
+    <title>Serenity — Responsive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#A0E9FD" />
+                <stop offset="1" stop-color="#B6A0FF" />
+              </linearGradient>
+            </defs>
+            <rect width="48" height="48" rx="10" fill="url(#g1)"></rect>
+            <circle cx="24" cy="18" r="6" fill="#fff"></circle>
+          </svg>
+          <div>
+            <h1 class="site-title">Serenity</h1>
+            <p class="site-tag">Responsive photo gallery</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="#gallery">Gallery</a>
+          <a href="#featured">Featured</a>
+          <a href="#about">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <h2>Focus on Responsiveness</h2>
+          <p class="lead">
+            A minimal, elegant gallery that adapts to all screens. 
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#gallery">Explore Gallery</a>
+            <a class="btn ghost" href="#about">Learn More</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured" class="container featured">
+        <h3 class="section-title">Featured Collections</h3>
+        <div class="collections">
+          <article class="collection">
+            <div
+              class="thumb"
+              style="
+                background-image: url('https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg?auto=compress&cs=tinysrgb&w=800');
+              "
+            ></div>
+            <h4>Mountains</h4>
+            <p class="muted">Landscape • Calm</p>
+          </article>
+          <article class="collection">
+            <div
+              class="thumb"
+              style="
+                background-image: url('https://images.pexels.com/photos/358574/pexels-photo-358574.jpeg?auto=compress&cs=tinysrgb&w=800');
+              "
+            ></div>
+            <h4>Portraits</h4>
+            <p class="muted">People • Intimate</p>
+          </article>
+          <article class="collection">
+            <div
+              class="thumb"
+              style="
+                background-image: url('https://images.pexels.com/photos/317157/pexels-photo-317157.jpeg?auto=compress&cs=tinysrgb&w=800');
+              "
+            ></div>
+            <h4>City Life</h4>
+            <p class="muted">Urban • Night</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="gallery" class="container gallery">
+        <h3 class="section-title">Gallery</h3>
+        <p class="section-sub">
+          Hover any card to reveal the caption; resize the browser to see the
+          grid adapt.
+        </p>
+
+        <div class="grid">
+          <figure class="card">
+            <img
+              src="https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="mountain lake"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Mountain Lake</strong>
+              <span>Nature • Calm</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card">
+            <img
+              src="https://images.pexels.com/photos/358574/pexels-photo-358574.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="portrait"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Warm Portrait</strong>
+              <span>People • Intimate</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card">
+            <img
+              src="https://images.pexels.com/photos/317157/pexels-photo-317157.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="city skyline"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>City Skyline</strong>
+              <span>Urban • Dusk</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card">
+            <img
+              src="https://images.pexels.com/photos/104827/cat-pet-animal-domestic-104827.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="cat closeup"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Curious Cat</strong>
+              <span>Animals • Cute</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card">
+            <img
+              src="https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="sandy beach"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Sandy Beach</strong>
+              <span>Seaside • Relax</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card">
+            <img
+              src="https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="desert dunes"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Desert Dunes</strong>
+              <span>Landscape • Texture</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery-actions">
+          <button class="btn outline">Load more</button>
+          <button class="btn ghost">Subscribe</button>
+        </div>
+      </section>
+
+      <section id="about" class="container about">
+        <h3 class="section-title">About</h3>
+        <p class="">
+          
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2025 Serenity Gallery • Produced by SaimStudio</p>
+       
+      </div>
+    </footer>
+  </body>
+</html>
